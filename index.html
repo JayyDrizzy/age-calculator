@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Age Calculator</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- js-datepicker CSS -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/js-datepicker/dist/datepicker.min.css">
+
+    <!-- Luxon -->
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3/build/global/luxon.min.js"></script>
+
+    <!-- js-datepicker -->
+    <script src="https://cdn.jsdelivr.net/npm/js-datepicker"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="calculator">
+
+            <h1>Age Calculator</h1>
+
+            <p class="description">
+                Enter your date of birth to calculate your exact age.
+            </p>
+
+            <form id="ageForm">
+
+                <label for="birthdate">
+                    Date of Birth
+                </label>
+
+                <input
+                    type="text"
+                    id="birthdate"
+                    placeholder="Select your birthdate"
+                    autocomplete="off"
+                    readonly
+                >
+
+                <button type="submit">
+                    Calculate Age
+                </button>
+
+            </form>
+
+
+            <!-- Error message -->
+            <p id="errorMessage"></p>
+
+
+            <!-- Result -->
+            <div id="result" class="result">
+
+                <h2>Your Age</h2>
+
+                <div class="age-display">
+
+                    <div class="age-box">
+                        <span id="years">0</span>
+                        <small>Years</small>
+                    </div>
+
+                    <div class="age-box">
+                        <span id="months">0</span>
+                        <small>Months</small>
+                    </div>
+
+                    <div class="age-box">
+                        <span id="days">0</span>
+                        <small>Days</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

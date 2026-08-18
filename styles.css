@@ -1,0 +1,341 @@
+/* =========================
+   RESET
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+   ========================= */
+
+body {
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #111827,
+        #1e3a5f
+    );
+
+    color: #222;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+   ========================= */
+
+.container {
+    width: 100%;
+
+    max-width: 600px;
+
+    padding: 20px;
+}
+
+
+/* =========================
+   CALCULATOR
+   ========================= */
+
+.calculator {
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+}
+
+
+/* =========================
+   TITLE
+   ========================= */
+
+.calculator h1 {
+    font-size: 36px;
+
+    margin-bottom: 10px;
+
+    color: #111827;
+}
+
+
+/* Description */
+
+.description {
+    color: #666;
+
+    margin-bottom: 30px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   FORM
+   ========================= */
+
+form {
+    text-align: left;
+}
+
+
+/* Label */
+
+label {
+    display: block;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+    color: #333;
+}
+
+
+/* =========================
+   DATE INPUT
+   ========================= */
+
+#birthdate {
+    width: 100%;
+
+    padding: 14px;
+
+    border: 2px solid #ddd;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    cursor: pointer;
+
+    background-color: white;
+
+    color: #333;
+}
+
+
+/* Input when selected */
+
+#birthdate:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+
+/* =========================
+   BUTTON
+   ========================= */
+
+button {
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+
+/* Button hover */
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+
+/* Button click */
+
+button:active {
+    transform: translateY(1px);
+}
+
+
+/* =========================
+   ERROR MESSAGE
+   ========================= */
+
+#errorMessage {
+    color: #dc2626;
+
+    margin-top: 15px;
+
+    font-weight: bold;
+
+    min-height: 20px;
+}
+
+
+/* =========================
+   RESULT
+   ========================= */
+
+.result {
+    margin-top: 30px;
+
+    padding-top: 25px;
+
+    border-top: 1px solid #ddd;
+}
+
+
+.result h2 {
+    margin-bottom: 20px;
+
+    color: #111827;
+}
+
+
+/* =========================
+   AGE DISPLAY
+   ========================= */
+
+.age-display {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+}
+
+
+/* Individual age boxes */
+
+.age-box {
+    width: 130px;
+
+    padding: 20px 10px;
+
+    background-color: #f3f4f6;
+
+    border-radius: 10px;
+
+    border: 1px solid #e5e7eb;
+}
+
+
+/* Numbers */
+
+.age-box span {
+    display: block;
+
+    font-size: 35px;
+
+    font-weight: bold;
+
+    color: #2563eb;
+
+    margin-bottom: 5px;
+}
+
+
+/* Years / Months / Days */
+
+.age-box small {
+    color: #555;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   DATEPICKER
+   ========================= */
+
+/* Datepicker container */
+
+.datepicker {
+    font-family: Arial, sans-serif;
+}
+
+
+/* Datepicker selected day */
+
+.datepicker .qs-active {
+    background-color: #2563eb;
+}
+
+
+/* Datepicker hover */
+
+.datepicker .qs-square:not(.qs-empty):not(.qs-disabled):hover {
+    background-color: #dbeafe;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        padding: 15px;
+    }
+
+
+    .calculator {
+        padding: 25px;
+    }
+
+
+    .calculator h1 {
+        font-size: 30px;
+    }
+
+
+    .age-display {
+        gap: 8px;
+    }
+
+
+    .age-box {
+        width: 100px;
+
+        padding: 15px 5px;
+    }
+
+
+    .age-box span {
+        font-size: 28px;
+    }
+
+}
